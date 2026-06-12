@@ -1,65 +1,98 @@
 # Hi, I'm Rehan Shaik
 
+### Computer Science Undergraduate | AI/ML Enthusiast | Software Developer
+
+
 
 ## About Me
 
-* Computer Science Engineering Undergraduate (2nd Year)
-* Currently exploring development and machine learning by working on hands-on projects and real-world use cases
-* Interested in understanding how systems work internally rather than just using tools at the surface level
-* I prefer learning through building, experimenting, and continuously improving my problem-solving approach
+* Computer Science Engineering Undergraduate at VIT-AP University (3rd year)
+* Interested in Machine Learning, Artificial Intelligence, and Software Development
+* Passionate about building intelligent and scalable systems that solve real-world problems
+* Prefer learning through building, experimenting, and understanding systems from first principles
+
 
 
 ## Tech Stack
 
-Languages: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="30" title="Java"/>    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30" title="Python"/>    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="30" title="C"/>
+### AI & Machine Learning
 
-Web Development: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="30" title="HTML"/>    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="30" title="CSS"/>    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30" title="JavaScript"/>    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="30" title="TypeScript"/>
+ **TensorFlow • Keras • Scikit-Learn • OpenCV • Computer Vision • CNNs**
 
-Frameworks & Libraries: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="30" title="Bootstrap"/>    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="30" title="Angular"/>
+### Languages
 
-Database: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="30" title="SQL"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=java" width="48" title="Java"/>
+  <img src="https://skillicons.dev/icons?i=python" width="48" title="Python"/>
+  <img src="https://skillicons.dev/icons?i=c" width="48" title="C"/>
+</p>
 
-Tools:  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="30" title="Git"/>    <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="30" title="GitHub"/>
+### Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html" width="48" title="HTML"/>
+  <img src="https://skillicons.dev/icons?i=css" width="48" title="CSS"/>
+  <img src="https://skillicons.dev/icons?i=js" width="48" title="JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=ts" width="48" title="TypeScript"/>
+  <img src="https://skillicons.dev/icons?i=angular" width="48" title="Angular"/>
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" title="Next.js"/>
+  <img src="https://skillicons.dev/icons?i=bootstrap" width="48" title="Bootstrap"/>
+</p>
+
+### Database & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" title="MySQL"/>
+  <img src="https://skillicons.dev/icons?i=git" width="48" title="Git"/>
+  <img src="https://skillicons.dev/icons?i=github" width="48" title="GitHub"/>
+</p>
+
+
+
+## Featured Projects
+
+### Saurashtra Character Recognition System
+
+* Built an end-to-end OCR system for the low-resource Saurashtra script using CNNs and Computer Vision
+* Created a custom dataset of 850+ images across 85 character classes
+* Achieved 97–98% validation accuracy through data augmentation and model optimization
+
+### Genesis
+
+* AI-powered platform that converts natural language prompts into validated application schemas
+* Designed multi-stage AI generation and validation pipelines using Gemini API
+* Built with Next.js, TypeScript, and REST APIs
+
 
 
 ## Currently Exploring
 
-* Machine Learning fundamentals with a focus on understanding concepts and applying them to practical problems
-* Backend development to build complete and scalable applications beyond frontend interfaces
-* Designing and building real-world systems that solve meaningful and practical problems
+* Machine Learning Fundamentals
+* Deep Learning and Neural Networks
+* Natural Language Processing (NLP)
+* Backend Development
+* System Design Fundamentals
+* Open Source Development
+
 
 
 ## Collaboration
 
 I am open to:
 
-* Working on interesting and impactful projects that involve real-world problem solving
-* Learning with others through collaboration, discussions, and shared development efforts
-* Contributing to ideas, projects, or teams that aim to build meaningful technology
+* AI and Machine Learning Projects
+* Full-Stack Development Projects
+* Open Source Contributions
+* Research and Development Opportunities
+* Building Technology with Real-World Impact
+
+
 
 
 ## Connect With Me
 
-* LinkedIn: [https://linkedin.com/in/rehan-shaik-872689323](https://www.linkedin.com/in/rehan-shaik-872689323)
+* LinkedIn: https://www.linkedin.com/in/rehan-shaik-872689323
 
+---
 
-
-
-
-
-
-
-<!--
-**rehanhub-06/rehanhub-06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*"Building systems, exploring ideas, and continuously learning through hands-on experience."*
